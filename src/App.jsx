@@ -1,6 +1,6 @@
-import Counter from './Counter'
-import Batsman from './Batsman'
-import fruit from './fruit'
+import Counter from './Counter';
+import Batsman from './Batsman';
+import Fruit from './fruit';
 import './App.css'
 
 function App() {
@@ -21,10 +21,11 @@ function handleClick() {
   return (
     <>
       <h1>Get started</h1> 
-      
-<Counter />
-      <Batsman />
-      <fruit />
+      <h2>hi</h2>
+    <Fruit />
+        <Counter />
+        <Batsman />
+    
 
 
       <button onClick={handleClick}>Click me</button>
